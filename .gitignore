@@ -1,0 +1,47 @@
+# =============================================================================
+# multi-cloud-platform .gitignore
+# Red Hat engineering standard — never commit secrets or generated state
+# =============================================================================
+
+# Terraform — state and providers
+**/.terraform/
+*.tfstate
+*.tfstate.backup
+*.tfstate.lock.info
+.terraform.lock.hcl
+
+# Terraform variables (may contain secrets)
+*.tfvars
+*.tfvars.json
+!example.tfvars
+
+# Crash logs
+crash.log
+
+# Override files
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Cloud credentials
+.env
+.env.*
+*.pem
+*.key
+*credentials*
+*secrets*
+
+# Python virtualenv
+.venv/
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
